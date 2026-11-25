@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #000000;
+  --surface: #0A0A0A;
+  --surface-2: #111111;
+  --line: rgba(255, 255, 255, 0.12);
+  --line-strong: rgba(255, 255, 255, 0.24);
+  --text: #EDEAE5;
+  --soft: #D6D2CC;
+  --muted: #A8A39D;
+  --faint: #8C8780;
+  --accent: #39FF14;
+}
+
+@theme {
+  --breakpoint-md: 51.3rem;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-fg: var(--text);
+  --color-soft: var(--soft);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-accent: var(--accent);
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@utility wrap {
+  @apply mx-auto w-full max-w-[1240px] px-5 md:px-10;
+}
+
+@utility box {
+  @apply border border-line bg-surface p-6 md:p-8;
+}
+
+@utility page {
+  @apply wrap pb-24 pt-14 md:pb-32 md:pt-20;
+}
+
+body {
+  @apply bg-bg font-sans text-fg antialiased;
+}
