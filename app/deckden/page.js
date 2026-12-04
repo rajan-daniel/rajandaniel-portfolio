@@ -42,8 +42,9 @@ export default function DeckDen() {
               src={src}
               alt={alt}
               fill
+              loading={i === 0 ? "eager" : "lazy"}
               sizes="(min-width: 821px) 70vw, 100vw"
-              className={`object-cover grayscale transition-opacity duration-300 ${i === current ? "opacity-100" : "opacity-0"}`}
+              className={`object-cover transition-opacity duration-300 ${i === current ? "opacity-100" : "opacity-0"}`}
             />
           ))}
           {corners.map((corner) => (

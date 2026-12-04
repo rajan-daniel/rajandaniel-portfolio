@@ -42,7 +42,7 @@ export const hero = {
     [],
     [["accent", "$"], ["fg", " git log --oneline -3"]],
     [["accent", "a3f9c21"], ["fg", " feat: In Progress."], ["muted", " Seeking full-time professional role. Continued development of the DeckDen, developing skills in JavaScript."]],
-    [["accent", "91be07d"], ["fg", " docs: Upcoming."], ["muted", " Beta version of the DeckDen. Initial design plans of a Chrome extension that lets users loop YouTube videos at specific timestamps."]],
+    [["accent", "91be07d"], ["fg", " docs: Upcoming."], ["muted", " Beta version of the DeckDen. Initial design plans of an IT asset tracking software."]],
     [["accent", "7c04d8e"], ["fg", " refactor: Direction."], ["muted", " Upcoming projects mostly revolve around exploring system architecture and design that can translate to any environment."]],
     [],
     [["accent", "$"], ["fg", " "], ["cursor", ""]],
@@ -98,9 +98,10 @@ export const deckden = {
   preview: {
     label: "preview",
     images: [
-      { src: "/assets/deckden/1.png", alt: "DeckDen deck editor showing a Union Arena deck" },
-      { src: "/assets/deckden/2.png", alt: "DeckDen home page: every deck, every game" },
-      { src: "/assets/deckden/3.png", alt: "DeckDen section about connecting decks to an AI assistant" },
+      { src: "/assets/deckden/1.png", alt: "DeckDen deck editor showing an example Yu-Gi-Oh deck" },
+      { src: "/assets/deckden/2.png", alt: "DeckDen home page: One deck tracker, multiple games." },
+      { src: "/assets/deckden/3.png", alt: "DeckDen example public deck view" },
+      { src: "/assets/deckden/4.png", alt: "DeckDen example profile page" }
     ],
   },
   facts: [
@@ -110,7 +111,7 @@ export const deckden = {
     { label: "AI access", value: "Read-only" },
   ],
   overview: [
-    "A deck tracker for players who don't stick to one game. Build and save decklists for Yu-Gi-Oh! and Union Arena, search real card data, and share a public profile.",
+    "A deck tracker for players who don't stick to one game. Build and save decklists for Yu-Gi-Oh! and Pokémon, search real card data, and share a public profile.",
     "**One account, every game.** A single sign-in and one public-facing profile for all the decks you build. **Secure sign-in.** Hashed passwords, JWT sessions and passkeys. **Public or private.** Set the visibility of every deck on its own. Choose to share what you want.",
     "**API card search.** Search each game’s cards through third-party APIs or an in-house database. **Quick deck editing.** Add or remove cards from your deck with a single click. **Ask your AI assistant.** Get advice on deck strategies using a local MCP server that lets Claude Desktop read your decks with a read-only token.",
   ],
